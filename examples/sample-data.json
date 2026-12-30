@@ -1,0 +1,28 @@
+{
+  "grants": [
+    {
+      "id": "G-2026-01",
+      "donor": "Example Foundation",
+      "title": "Community Health Outreach",
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "lines": [
+        { "category": "Personnel", "amount_cents": 600000 },
+        { "category": "Supplies", "amount_cents": 250000 },
+        { "category": "Travel", "amount_cents": 120000 },
+        { "category": "Training", "amount_cents": 80000 }
+      ]
+    }
+  ],
+  "expenses": [
+    { "id": 1, "grant_id": "G-2026-01", "category": "Personnel", "date": "2026-01-31", "amount_cents": 100000, "note": "January salaries" },
+    { "id": 2, "grant_id": "G-2026-01", "category": "Personnel", "date": "2026-02-28", "amount_cents": 100000, "note": "February salaries" },
+    { "id": 3, "grant_id": "G-2026-01", "category": "Personnel", "date": "2026-03-31", "amount_cents": 100000, "note": "March salaries" },
+    { "id": 4, "grant_id": "G-2026-01", "category": "Supplies", "date": "2026-02-10", "amount_cents": 140000, "note": "First-aid kits" },
+    { "id": 5, "grant_id": "G-2026-01", "category": "Supplies", "date": "2026-05-12", "amount_cents": 92000, "note": "Water filters" },
+    { "id": 6, "grant_id": "G-2026-01", "category": "Travel", "date": "2026-03-15", "amount_cents": 45000, "note": "Field visits, east district" },
+    { "id": 7, "grant_id": "G-2026-01", "category": "Travel", "date": "2026-06-02", "amount_cents": 83000, "note": "Field visits, hill tracts" },
+    { "id": 8, "grant_id": "G-2026-01", "category": "Training", "date": "2026-04-20", "amount_cents": 30000, "note": "Volunteer workshop" }
+  ],
+  "next_expense_id": 9
+}
