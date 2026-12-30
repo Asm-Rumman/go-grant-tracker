@@ -1,0 +1,12 @@
+# Build output
+/bin/
+/granttracker
+*.exe
+
+# Local data files
+/grants.json
+*.tmp
+
+# Editor files
+.vscode/
+.idea/
